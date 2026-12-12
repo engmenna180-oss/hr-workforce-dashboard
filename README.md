@@ -14,8 +14,8 @@ An interactive Power BI dashboard for exploring workforce composition and HR out
 
 ## Files
 
-- `HR-Workforce-Dashboard.pbix` — Power BI report and its embedded model
-- `dashboard-preview.png` — a still frame extracted from the supplied screen recording
+- HR-Workforce-Dashboard.pbix — Power BI report and its embedded model
+- dashboard-preview.png — a still frame extracted from the supplied screen recording
 
 ## Open the report
 
@@ -23,4 +23,4 @@ Open the PBIX in Power BI Desktop, then use the department and hiring-year slice
 
 ## Data note
 
-The PBIX includes employee-level fields. Confirm the source data is public or synthetic before publishing the file to a public repository. No separate CSV or Excel source file was included with the materials provided.
+The report uses HR data embedded in the PBIX model. No separate CSV or Excel source file was included with the materials provided.
